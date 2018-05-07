@@ -9,6 +9,9 @@ what is data usa
 what are the different sources and their credibility
 
 # [Navigating API](#navigating-api)
+| County                      |        Geocode |
+| --------------------------- | -------------- |
+| Santa Clara                 |      04000US06 |
 
 | City                        |        Geocode |
 | --------------------------- | -------------- |
@@ -24,6 +27,24 @@ what are the different sources and their credibility
 | Los Gatos, CA               | 16000US0644112 |
 | Milpitas, CA                | 16000US0647766 |
 | Morgan Hill, CA             | 16000US0649278 |
-|Santa Clara, CA              | 16000US0669084 |
+| Santa Clara, CA             | 16000US0669084 |
 | Saratoga, CA                | 16000US0670280 |
 | Sunnyvale, CA               | 16000US0677000 |
+
+# [Using the API](#using-api)
+
+The DataUSA API uses URL based calls to DataUSA's servers, returning JSON structured data. The most basic style of URL call to the [Data API](https://github.com/DataUSA/datausa-api/wiki/Data-API) is
+
+`http://api.datausa.io/api/?show=cip&sumlevel=all`
+
+The `show` parameter is required, and should be one of the attributes listed in DataUSA's [Attribute API](https://github.com/DataUSA/datausa-api/wiki/Attribute-API). The `sumlevel` parameter allows changes in granularity.
+
+To filter this to just geographical areas we are interested in, we can add the `geo` tag, using one of the geocodes in the [API Navigation](#navigating-api) section.
+
+`http://api.datausa.io/api/?show=cip&sumlevel=all&geo=04000US06`
+
+This would show us CIP (Classification of Instructional Programs) data for all of Santa Clara County.
+
+We can also add the `required` parameter, which lets us pull specific columns from the data tables DataUSA references. The full structure of these data tables can be found at [https://api.datausa.io/api/variables/](https://api.datausa.io/api/variables/).
+
+To determine which columns you can search for, you should look for any attributes used as a `show` parameter. The columns of tables containing any of these parameters will be searchable. Additionally, not including the `request` parameter, as in the above URL, allows us to see all the columns for tables with this parameter.
