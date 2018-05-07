@@ -48,3 +48,11 @@ This would show us CIP (Classification of Instructional Programs) data for all o
 We can also add the `required` parameter, which lets us pull specific columns from the data tables DataUSA references. The full structure of these data tables can be found at [https://api.datausa.io/api/variables/](https://api.datausa.io/api/variables/).
 
 To determine which columns you can search for, you should look for any attributes used as a `show` parameter. The columns of tables containing any of these parameters will be searchable. Additionally, not including the `request` parameter, as in the above URL, allows us to see all the columns for tables with this parameter.
+
+We can also make calls to specific regions (useful for exploring the county/city level data structures) with
+
+`http://api.datausa.io/attrs/geo/04000US25/children/`
+
+and
+
+`http://api.datausa.io/attrs/geo/04000US25/parents/`
