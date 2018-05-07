@@ -51,10 +51,10 @@ To determine which columns you can search for, you should look for any attribute
 
 We can also make calls to specific regions (useful for exploring the county/city level data structures) with
 
-`http://api.datausa.io/attrs/geo/04000US06/children/`
+`http://api.datausa.io/attrs/geo/05000US06085/children/`
 
 and
 
-`http://api.datausa.io/attrs/geo/04000US06/parents/`
+`http://api.datausa.io/attrs/geo/05000US06085/parents/`
 
 which return children and parents, respectively, of the region given by the geocode.
