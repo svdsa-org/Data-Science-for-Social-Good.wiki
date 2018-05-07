@@ -11,7 +11,7 @@ what are the different sources and their credibility
 # [Navigating API](#navigating-api)
 | County                      |        Geocode |
 | --------------------------- | -------------- |
-| Santa Clara                 |      04000US06 |
+| Santa Clara                 |   05000US06085 |
 
 | City                        |        Geocode |
 | --------------------------- | -------------- |
@@ -41,7 +41,7 @@ The `show` parameter is required, and should be one of the attributes listed in 
 
 To filter this to just geographical areas we are interested in, we can add the `geo` tag, using one of the geocodes in the [API Navigation](#navigating-api) section.
 
-`http://api.datausa.io/api/?show=cip&sumlevel=all&geo=04000US06`
+`http://api.datausa.io/api/?show=cip&sumlevel=all&geo=05000US06085`
 
 This would show us CIP (Classification of Instructional Programs) data for all of Santa Clara County.
 
